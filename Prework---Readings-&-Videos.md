@@ -12,5 +12,7 @@ It was separating itself from Java.
 5. Creating your first .NET application
 - after installation of .NET Core SDK, you would first open the command line and enter `dotnet new console` then `dotnet run`. The next output should be hello world. 
 
+## Tooling 
+1. 
 
 
