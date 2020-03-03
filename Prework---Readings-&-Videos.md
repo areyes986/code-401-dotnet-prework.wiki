@@ -13,6 +13,7 @@ It was separating itself from Java.
 - after installation of .NET Core SDK, you would first open the command line and enter `dotnet new console` then `dotnet run`. The next output should be hello world. 
 
 ## Tooling 
-1. 
+1. .exe is the output of the app you are building.
+- It is the file extension that is short for executable for the application you are building. To run the app, you would have to run it from the command line. I did not know you can do this, in your finder, you can just cd copy the pathway from the finder into your command line to access your file.
 
-
+2. 
