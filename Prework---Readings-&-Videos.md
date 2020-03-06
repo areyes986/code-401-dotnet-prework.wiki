@@ -22,5 +22,20 @@ It was separating itself from Java.
 3. Intermediate Language (IL - code that is written in high lvl .NET languages) is when you have compiled code such as C# and you do not get machine code.
 - This is different from languages that runs on top of runtime. Once your intermediate language is produced, it is then to be ran and CLR takes over and does just-in-time compiling (JIT). This turns your IL into machine and then it can be ran by a CPU. IL is also called Common Intermediate Language (CIL) or Microsoft Intermediate Language (MSIL).
 
-4. 
-5. 
+4. Managed data is when runtime automatically handles/manages objects and releases them when they are not being used anymore. 
+- You can you un/managed data in .NET Framework application if our code is managed. Although, we might not always knows when our data is being managed.
+
+5. CLR lets it be easy to design where objects interact across different languages.
+- Although different languages, they can communicate. This is possible because language compilers/tools use a common system type defined by the runtime and follow its rules.
+
+## C# Language
+1. C# is an object-oriented language.
+- It is simpler compared to C and C++ but more flexible than Java. 
+- C# also supports encapsulation, inheritance, and polymorphism. It is easy to develop software components using language constructs such as:  
+ **Delegates**- encapsulated method signatures. Enables type-safe event notifications.  
+**Properties**- serves as accessors for private member variables.  
+**Attributes**- provides declarative metadata on types at the runtime.  
+**XML doc comments**  
+**LINQ**- Language-Integrated Query. Helps built-in query capabilities across data sources.  
+- Interop helps C# programs to do mostly anything that C++ apps can do and even supports pointers and concepts of unsafe code.
+- When a program is executed, it is loaded into the Common Language Runtime . If security requirements are met, the CLR performs Just-in-Time compilation that coverts IL into native machine instructions.  
