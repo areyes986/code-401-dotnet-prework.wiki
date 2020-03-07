@@ -47,6 +47,5 @@ It was separating itself from Java.
 
 3. There are many different types of arrays. Such as:
 - **Single-Dimensional Arrays** - `new` operator initializes the array elements to the default values and must be used when you assign an array to a variable without initialization. Length specifiers are not needed when its supplied already by the num of elements in the list. 
-- **Multidimensional Arrays** - 
-- 
-
+- **Multidimensional Arrays** - These are arrays with more than one dimension. Syntax to create a 2 dimensional array of four rows and two columns: `int[,] array = new int[4, 2];` 
+- **Jagged Arrays** - this is an array of arrays and can be different dimensions and sizes. The elements are type reference that initializes to null.
