@@ -39,3 +39,14 @@ It was separating itself from Java.
 **LINQ**- Language-Integrated Query. Helps built-in query capabilities across data sources.  
 - Interop helps C# programs to do mostly anything that C++ apps can do and even supports pointers and concepts of unsafe code.
 - When a program is executed, it is loaded into the Common Language Runtime . If security requirements are met, the CLR performs Just-in-Time compilation that coverts IL into native machine instructions.  
+
+2. Arrays - Declaring an array, you specify the type of its elements. 
+- Specify `object` as its type to store elements of any type and the number of dimensions and length are established when the array is created with the values not being able to change. 
+- Ex of syntax: `int[] array = new int[5];`
+- Arrays are objects in C#.
+
+3. There are many different types of arrays. Such as:
+- **Single-Dimensional Arrays** - `new` operator initializes the array elements to the default values and must be used when you assign an array to a variable without initialization. Length specifiers are not needed when its supplied already by the num of elements in the list. 
+- **Multidimensional Arrays** - 
+- 
+
