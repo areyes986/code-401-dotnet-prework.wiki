@@ -1,3 +1,7 @@
+## Upgrade Your Tech Skills with Deliberate Practice
+I really liked this article. It was pretty motivating. It opened my eyes to having a better quality of practicing when I am practicing any skill and not just putting in the hours. It shows how you should push yourself just beyond the edge of your comfort zone and that helps you improve. When practicing I am going to try and be more aware of my practice by asking myself questions before, during, and after. 
+
+
 ## Carol Dweck on the Growth Mindset
 She talks about the power of yet and building that bridge! I remember growing up, getting compliments from parents on being smart if I excelled at something but whenever I failed or struggled with something else, it was devastating to me that I did not understand it right away. It got me really down when that happened and prevented me from trying harder because that meant I would just feel bad about myself the whole time causing me to have a fixed mindset I really like the idea of YET. If I get kids one day, I will definitely use this method of praising my children, if they struggle just let them know that they do not understand YET. That way they will persevere through it and know they will eventually understand what they are trying to learn. 
 
